@@ -1,17 +1,17 @@
 // Place any global data in this file.
 // You can import this data from anywhere in your site by using the `import` keyword.
 
-export const SITE_TITLE = "Mainline - Modern Astro Template";
+export const SITE_TITLE = "Matthias Q. Portfolio";
 export const SITE_DESCRIPTION =
   "A modern, fully featured Astro template built with Shadcn/UI, TailwindCSS and TypeScript, perfect for your next web application.";
 
 export const GITHUB_URL =
-  "https://github.com/shadcnblocks/mainline-astro-template";
+  "https://github.com/N3uralN3twork/mainline-astro-template";
 
 export const SITE_METADATA = {
   title: {
-    default: "Mainline - Modern Astro Template",
-    template: "%s | Mainline",
+    default: "Matthias Q. Portfolio",
+    template: "%s | Matthias Q.",
   },
   description:
     "A modern Astro template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",

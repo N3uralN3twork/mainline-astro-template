@@ -3,5 +3,25 @@
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit"
   },
-  "editor.defaultFormatter": "esbenp.prettier-vscode"
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#ddead2",
+    "activityBar.background": "#ddead2",
+    "activityBar.foreground": "#15202b",
+    "activityBar.inactiveForeground": "#15202b99",
+    "activityBarBadge.background": "#7d9cc2",
+    "activityBarBadge.foreground": "#15202b",
+    "commandCenter.border": "#15202b99",
+    "sash.hoverBorder": "#ddead2",
+    "statusBar.background": "#c3d9b0",
+    "statusBar.foreground": "#15202b",
+    "statusBarItem.hoverBackground": "#a9c88e",
+    "statusBarItem.remoteBackground": "#c3d9b0",
+    "statusBarItem.remoteForeground": "#15202b",
+    "titleBar.activeBackground": "#c3d9b0",
+    "titleBar.activeForeground": "#15202b",
+    "titleBar.inactiveBackground": "#c3d9b099",
+    "titleBar.inactiveForeground": "#15202b99"
+  },
+  "peacock.color": "#c3d9b0"
 }

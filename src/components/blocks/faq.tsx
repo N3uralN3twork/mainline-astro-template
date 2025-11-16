@@ -8,52 +8,42 @@ import { cn } from "@/lib/utils";
 
 const categories = [
   {
-    title: "Support",
+    title: "About me",
     questions: [
       {
-        question: "How do I update my account without breaking my laptop?",
+        question: "Who am I?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
-      },
-      {
-        question: "Is support free, or do I need to Google everything?",
-        answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "My name is Matthias and I am a 28 year old data engineer from Ohio.",
       },
       {
         question: "Are you going to be subsumed by AI?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Probably in the future, but not today.",
       },
     ],
   },
   {
-    title: "Your account",
+    title: "Motivation",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "Why are you doing this?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
-      },
-      {
-        question: "Are you going to be subsumed by AI?",
-        answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
-      },
+          "I just enjoy building things tbh.",
+      }
     ],
   },
   {
-    title: "Other questions",
+    title: "Random",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "What's your favorite color?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "My favorite color is orange!",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "What is the meaning of life?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "I don't know quite yet, but it's prolly not 42.",
       },
     ],
   },

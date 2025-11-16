@@ -53,7 +53,7 @@ const BlogPosts = ({ posts }: { posts: any[] }) => {
                       </span>
                     </div>
                     <Badge variant="secondary" className="h-fit">
-                      10 Min Read
+                      {post.data.readTime}
                     </Badge>
                   </div>
                 </div>
