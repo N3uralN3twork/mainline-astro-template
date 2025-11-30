@@ -9,51 +9,48 @@ import { Textarea } from "@/components/ui/textarea";
 
 const contactInfo = [
   {
-    title: "Corporate office",
+    title: "My office",
     content: (
       <p className="text-muted-foreground mt-3">
-        1 Carlsberg Close
+        Brunswick
         <br />
-        1260 Hillview, Australia
+        Ohio, USA
       </p>
     ),
   },
   {
-    title: "Email us",
+    title: "Email me",
     content: (
       <div className="mt-3">
         <div>
-          <p className="">Careers</p>
+          <p className="">Personal</p>
           <a
-            href="mailto:careers@streamline.com"
+            href="mailto:miq_qedquinn@yahoo.com"
             className="text-muted-foreground hover:text-foreground"
           >
-            careers@streamline.com
+            miq_qedquinn@yahoo.com
           </a>
         </div>
         <div className="mt-1">
-          <p className="">Press</p>
+          <p className="">Work</p>
           <a
-            href="mailto:press@streamline.com"
+            href="mailto:miquinn2016@gmail.com"
             className="text-muted-foreground hover:text-foreground"
           >
-            press@streamline.com
+            miquinn2016@gmail.com
           </a>
         </div>
       </div>
     ),
   },
   {
-    title: "Follow us",
+    title: "Follow me",
     content: (
       <div className="mt-3 flex gap-6 lg:gap-10">
         <a href="#" className="text-muted-foreground hover:text-foreground">
-          <Facebook className="size-5" />
-        </a>
-        <a href="#" className="text-muted-foreground hover:text-foreground">
           <Twitter className="size-5" />
         </a>
-        <a href="#" className="text-muted-foreground hover:text-foreground">
+        <a href="https://www.linkedin.com/in/matthiasquinn/" className="text-muted-foreground hover:text-foreground">
           <Linkedin className="size-5" />
         </a>
       </div>
@@ -66,10 +63,10 @@ export const Contact = () => {
     <section className="py-28 lg:py-32 lg:pt-44">
       <div className="container max-w-2xl">
         <h1 className="text-center text-2xl font-semibold tracking-tight md:text-4xl lg:text-5xl">
-          Contact us
+          Contact me
         </h1>
         <p className="text-muted-foreground mt-4 text-center leading-snug font-medium lg:mx-auto">
-          Hopefully this form gets through our spam filters.
+          Hopefully this form gets through my spam filters.
         </p>
 
         <div className="mt-10 flex justify-between gap-8 max-sm:flex-col md:mt-14 lg:mt-20 lg:gap-12">

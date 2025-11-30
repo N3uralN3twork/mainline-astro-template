@@ -1,16 +1,37 @@
-import { DashedLine } from "../dashed-line";
-
 import { cn } from "@/lib/utils";
+
+// --- Components ---
+
+const DashedLine = ({
+  orientation = "horizontal",
+  className,
+}: {
+  orientation?: "horizontal" | "vertical";
+  className?: string;
+}) => {
+  return (
+    <div
+      className={cn(
+        "relative shrink-0 opacity-50",
+        orientation === "horizontal" ? "w-full border-t" : "h-full border-l",
+        "border-dashed border-neutral-400 dark:border-neutral-600",
+        className
+      )}
+    />
+  );
+};
+
+// --- Data ---
 
 const topItems = [
   {
-    title: "Reusable issue templates.",
+    title: "Senior Data Scientist.",
     description:
-      "Draft lightning-fast documents with our Smart Instructions and Templates.",
+      "Lead architect of multiple production models to explain and make underwriting decisions at Progressive Insurance.",
     images: [
       {
         src: "/resource-allocation/templates.webp",
-        alt: "Issue template interface",
+        alt: "Data model architecture",
         width: 495,
         height: 186,
       },
@@ -20,37 +41,16 @@ const topItems = [
     fade: [""],
   },
   {
-    title: "Simplify your stack.",
-    description: "No more Confluence, SharePoint, or Microsoft Word.",
+    title: "Technical Arsenal.",
+    description: "Leveraging a robust stack for advanced statistical analysis and modeling.",
     images: [
-      { src: "/logos/jira.svg", alt: "Jira logo", width: 48, height: 48 },
-      { src: "/logos/excel.svg", alt: "Excel logo", width: 48, height: 48 },
-      {
-        src: "/logos/notion.svg",
-        alt: "Notion logo",
-        width: 48,
-        height: 48,
-      },
-      { src: "/logos/word.svg", alt: "Word logo", width: 48, height: 48 },
-      {
-        src: "/logos/monday.svg",
-        alt: "Monday logo",
-        width: 48,
-        height: 48,
-      },
-      {
-        src: "/logos/drive.svg",
-        alt: "Google Drive logo",
-        width: 48,
-        height: 48,
-      },
-      {
-        src: "/logos/jira.svg",
-        alt: "Jira logo",
-        width: 48,
-        height: 48,
-      },
-      { src: "/logos/asana.svg", alt: "Asana logo", width: 48, height: 48 },
+      { src: "/logos/python.svg", alt: "Python logo", width: 48, height: 48 },
+      { src: "/logos/sql.svg", alt: "SQL logo", width: 48, height: 48 },
+      { src: "/logos/r.svg", alt: "R logo", width: 48, height: 48 },
+      { src: "/logos/tableau.svg", alt: "Tableau logo", width: 48, height: 48 },
+      { src: "/logos/snowflake.svg", alt: "Snowflake logo", width: 48, height: 48 },
+      { src: "/logos/powerbi.svg", alt: "PowerBI logo", width: 48, height: 48 },
+      { src: "/logos/sas.svg", alt: "SAS logo", width: 48, height: 48 },
     ],
     className:
       "flex-1 [&>.title-container]:mb-5 md:[&>.title-container]:mb-8 md:[&>.title-container]:translate-x-2 xl:[&>.title-container]:translate-x-4 [&>.title-container]:translate-x-0",
@@ -60,13 +60,13 @@ const topItems = [
 
 const bottomItems = [
   {
-    title: "Graveyard it.",
+    title: "Data Analyst History.",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.",
+      "Quantified project-specific effects on claims and acted as progenitor of a department-wide API POC.",
     images: [
       {
         src: "/resource-allocation/graveyard.webp",
-        alt: "Graveyard interface",
+        alt: "Data analysis metrics",
         width: 305,
         height: 280,
       },
@@ -76,13 +76,13 @@ const bottomItems = [
     fade: ["bottom"],
   },
   {
-    title: "Task discussions.",
+    title: "Education.",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.",
+      "M.S. in Statistics (3.95 GPA) and B.A. in Finance from Cleveland State University.",
     images: [
       {
-        src: "/resource-allocation/discussions.webp",
-        alt: "Task discussions interface",
+        src: "/resource-allocation/csu.webp",
+        alt: "Academic achievements",
         width: 320,
         height: 103,
       },
@@ -92,19 +92,19 @@ const bottomItems = [
     fade: [""],
   },
   {
-    title: "Notifications.",
+    title: "Research & Publications.",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.",
+      "Published works on the school-to-prison pipeline and youth trauma analysis using hierarchical models.",
     images: [
       {
-        src: "/resource-allocation/notifications.webp",
-        alt: "Notifications interface",
+        src: "/resource-allocation/Quinn-ResearchPaper.png",
+        alt: "Research papers",
         width: 305,
         height: 280,
       },
     ],
     className:
-      "[&>.title-container]:mb-5 md:[&>.title-container]:mb-8 xl:[&>.image-container]:translate-x-6 [&>.image-container]:translate-x-2",
+      "justify-normal [&>.title-container]:mb-5 md:[&>.title-container]:mb-8 xl:[&>.image-container]:translate-x-6 [&>.image-container]:translate-x-2",
     fade: ["bottom"],
   },
 ];
@@ -112,12 +112,15 @@ const bottomItems = [
 export const ResourceAllocation = () => {
   return (
     <section
-      id="resource-allocation"
+      id="experience"
       className="overflow-hidden pb-28 lg:pb-32"
     >
       <div className="">
         <h2 className="container text-center text-3xl tracking-tight text-balance sm:text-4xl md:text-5xl lg:text-6xl">
-          Mainline your resource allocation and execution
+          Matthias Quinn
+          <span className="block text-muted-foreground text-2xl sm:text-3xl mt-2 font-normal">
+            Senior Data Scientist & Analytically Minded Developer
+          </span>
         </h2>
 
         <div className="mt-8 md:mt-12 lg:mt-20">

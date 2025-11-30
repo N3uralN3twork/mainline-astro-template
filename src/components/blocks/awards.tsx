@@ -5,7 +5,7 @@ const awards = [
     title: "S-Prize - 1st Place",
     categories: ["Data Analytics", "Data Science"],
     year: "2023",
-    color: "bg-amber-300",
+    color: "bg-orange-300",
   },
   {
     title: "Data Fest Winner",

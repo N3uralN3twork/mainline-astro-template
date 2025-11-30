@@ -1,6 +1,7 @@
 ---
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 
+import { Awards3 } from '@/components/blocks/awards';
 import { Background } from '@/components/background';
 import { FAQ } from '@/components/blocks/faq';
 import { Features } from '@/components/blocks/features';
@@ -11,20 +12,20 @@ import { ResourceAllocation } from '@/components/blocks/resource-allocation';
 import { Testimonials } from '@/components/blocks/testimonials';
 import DefaultLayout from '@/layouts/DefaultLayout.astro';
 
-
-
+const breadcrumbs = [
+  { label: 'Home', href: '/', current: true}
+];
 ---
 
-<DefaultLayout title={SITE_TITLE} description={SITE_DESCRIPTION} >
+<DefaultLayout title={SITE_TITLE} description={SITE_DESCRIPTION} breadcrumbs={breadcrumbs}>
   <Background className="via-muted to-muted/80">
     <Hero />
-    <Logos client:only="react"/> 
-    <Features />
+    <Logos client:only="react" />
     <ResourceAllocation />
   </Background>
+  <Awards3 />
   <Testimonials client:only='react'/>
   <Background variant="bottom">
-    <Pricing client:only='react'/>
     <FAQ client:only='react'/>
   </Background>
 </DefaultLayout>

@@ -9,9 +9,14 @@ import { Investors } from '@/components/blocks/investors';
 import { DashedLine } from '@/components/dashed-line';
 import DefaultLayout from '@/layouts/DefaultLayout.astro';
 import { Awards3 } from '@/components/blocks/awards';
+
+const breadcrumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'About', current: true },
+];
 ---
 
-<DefaultLayout title={SITE_TITLE} description={SITE_DESCRIPTION} >
+<DefaultLayout title="About" breadcrumbs={breadcrumbs}>
     <Background>
       <div class="py-28 lg:py-32 lg:pt-44">
         <AboutHero />

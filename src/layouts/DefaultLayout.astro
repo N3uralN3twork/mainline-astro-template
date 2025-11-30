@@ -2,17 +2,30 @@
 import BaseHead from '@/components/BaseHead.astro';
 import { Footer } from '@/components/blocks/footer';
 import { Navbar } from '@/components/blocks/navbar';
+import Breadcrumb from '@/components/blocks/breadcrumb';
 
-const { title, description } = Astro.props;
+const { title, description, breadcrumbs } = Astro.props;
 ---
 
 <html lang="en">
     <head>		
         <BaseHead title={title} description={description}  />
     </head>
-    <body class={`h-screen antialiased`}
-    >
-        <Navbar client:only='react' />
+    <body class={`h-screen antialiased`}>
+        <header>
+          <!-- make the header a fixed height and vertically center -->
+          <div class="container mx-auto px-6 py-4 lg:py-6 flex items-center justify-between gap-4 h-14 lg:h-16">
+            {breadcrumbs ? (
+              <!-- ensure breadcrumb fills the header vertically -->
+              <div class="flex items-center h-full">
+                <Breadcrumb client:only="react" items={breadcrumbs} />
+              </div>
+            ) : null}
+
+            <!-- ask the navbar to avoid its own internal container -->
+            <Navbar client:only='react' noContainer />
+          </div>
+        </header>
         <main><slot /></main>
         <Footer />
     </body>

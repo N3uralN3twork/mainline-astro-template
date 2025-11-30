@@ -5,8 +5,13 @@ import { Background } from '@/components/background';
 import { Pricing } from '@/components/blocks/pricing';
 import { PricingTable } from '@/components/blocks/pricing-table';
 import DefaultLayout from '@/layouts/DefaultLayout.astro';
+
+const breadcrumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Pricing', current: true },
+];
 ---
-<DefaultLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>
+<DefaultLayout title={SITE_TITLE} description={SITE_DESCRIPTION} breadcrumbs={breadcrumbs}>
   <Background>
     <Pricing client:only='react' className="py-28 text-center lg:pt-44 lg:pb-32" />
     <PricingTable />

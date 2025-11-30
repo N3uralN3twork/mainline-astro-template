@@ -4,8 +4,14 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 import { Background } from '@/components/background';
 import { Contact } from '@/components/blocks/contact';
 import DefaultLayout from '@/layouts/DefaultLayout.astro';
+
+const breadcrumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Contact', current: true },
+];
 ---
-<DefaultLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>
+
+<DefaultLayout title={SITE_TITLE} description={SITE_DESCRIPTION} breadcrumbs={breadcrumbs}>
   <Background>
     <Contact />
   </Background>

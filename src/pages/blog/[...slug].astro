@@ -18,8 +18,13 @@ const post = Astro.props;
 const { title, description, pubDate, updatedDate, heroImage } = post.data;
 const { Content } = await render(post);
 
+const breadcrumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Blog', href: "/blog" },
+  { label: title, current: true },
+];
 ---
-<DefaultLayout>
+<DefaultLayout breadcrumbs={breadcrumbs}>
 	<div class="py-28 lg:pt-44 lg:pb-32">
 		<BlogPost post={post} client:only='react' >
 			<Content />

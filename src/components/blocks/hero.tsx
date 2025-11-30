@@ -1,35 +1,35 @@
 import {
   ArrowRight,
-  Blend,
-  ChartNoAxesColumn,
-  CircleDot,
-  Diamond,
+  Brain,
+  Database,
+  Lightbulb,
+  TrendingUp,
 } from "lucide-react";
 
 import { DashedLine } from "@/components/dashed-line";
-import { Button } from "@/components/ui/button";
 import { GITHUB_URL } from "@/consts";
+import { Button } from "@/components/ui/button";
 
 const features = [
   {
-    title: "Tailored workflows",
-    description: "Track progress across custom issue flows for your team.",
-    icon: CircleDot,
+    title: "Predictive Modeling",
+    description: "Forecasting future trends using advanced statistical algorithms.",
+    icon: TrendingUp,
   },
   {
-    title: "Cross-team projects",
-    description: "Collaborate across teams and departments.",
-    icon: Blend,
+    title: "Intelligent Systems",
+    description: "Building and deploying robust models for automated decisioning.",
+    icon: Brain,
   },
   {
-    title: "Milestones",
-    description: "Break projects down into concrete phases.",
-    icon: Diamond,
+    title: "Data Architecture",
+    description: "Designing scalable pipelines for complex data ecosystems.",
+    icon: Database,
   },
   {
-    title: "Progress insights",
-    description: "Track scope, velocity, and progress over time.",
-    icon: ChartNoAxesColumn,
+    title: "Strategic Insights",
+    description: "Transforming raw analytics into actionable business intelligence.",
+    icon: Lightbulb,
   },
 ];
 
@@ -40,12 +40,11 @@ export const Hero = () => {
         {/* Left side - Main content */}
         <div className="flex-1">
           <h1 className="text-foreground max-w-160 text-3xl tracking-tight md:text-4xl lg:text-5xl xl:whitespace-nowrap">
-            Mainline Astro template
+            Matthias Quinn
           </h1>
 
           <p className="text-muted-foreground text-1xl mt-5 md:text-3xl">
-            Mainline is an open-source website template built with shadcn/ui,
-            Tailwind 4 & Astro 5
+            This website is a portfolio showcasing my skills and experience as a Senior Data Scientist.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4 lg:flex-nowrap">
@@ -61,7 +60,7 @@ export const Hero = () => {
                 href="https://shadcnblocks.com"
                 className="max-w-56 truncate text-start md:max-w-none"
               >
-                Built by shadcnblocks.com
+                Built by shadcnblocks.com and modified by me
                 <ArrowRight className="stroke-3" />
               </a>
             </Button>
@@ -94,16 +93,6 @@ export const Hero = () => {
               </div>
             );
           })}
-        </div>
-      </div>
-
-      <div className="mt-12 max-lg:ml-6 max-lg:h-[550px] max-lg:overflow-hidden md:mt-20 lg:container lg:mt-24">
-        <div className="relative h-[793px] w-full">
-          <img
-            src="/hero.webp"
-            alt="hero"
-            className="w-full rounded-2xl object-cover object-left-top shadow-lg max-lg:rounded-tr-none"
-          />
         </div>
       </div>
     </section>
